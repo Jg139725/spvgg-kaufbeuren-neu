@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:47:31.919421+00:00",
+  "updatedAt": "2026-11-28T23:58:40.663156+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -2623,7 +2623,7 @@
       {
         "label": "E-Jugend Halle",
         "bfvName": "SpVgg Kaufbeuren",
-        "wettbewerb": "",
+        "wettbewerb": "Vorrunde Allgäuer Hallenmeisterschaft 2026/2027",
         "url": "https://www.bfv.de/mannschaften/-/02JGRP01SK000000VS5489B2VU644FQC",
         "matches": [
           {
@@ -2705,7 +2705,104 @@
           }
         ],
         "results": [],
-        "table": []
+        "table": [
+          {
+            "pos": 1,
+            "name": "(SG) Bedernau",
+            "sp": 0,
+            "s": 0,
+            "u": 0,
+            "n": 0,
+            "diff": 0,
+            "pkt": 0,
+            "svk": false,
+            "logo": "00ES8GNJ2S00000EVV0AG08LVUPGND5I"
+          },
+          {
+            "pos": 1,
+            "name": "FC 07 Memmingen",
+            "sp": 0,
+            "s": 0,
+            "u": 0,
+            "n": 0,
+            "diff": 0,
+            "pkt": 0,
+            "svk": false,
+            "logo": "00ES8GNJ44000004VV0AG08LVUPGND5I"
+          },
+          {
+            "pos": 1,
+            "name": "FC 98 Auerbach-Stetten",
+            "sp": 0,
+            "s": 0,
+            "u": 0,
+            "n": 0,
+            "diff": 0,
+            "pkt": 0,
+            "svk": false,
+            "logo": "00ES8GNJ2S00000BVV0AG08LVUPGND5I"
+          },
+          {
+            "pos": 1,
+            "name": "FSV Dirlewang",
+            "sp": 0,
+            "s": 0,
+            "u": 0,
+            "n": 0,
+            "diff": 0,
+            "pkt": 0,
+            "svk": false,
+            "logo": "00ES8GNJ2S00000MVV0AG08LVUPGND5I"
+          },
+          {
+            "pos": 1,
+            "name": "SG Amberg-Wiedergeltingen 1",
+            "sp": 0,
+            "s": 0,
+            "u": 0,
+            "n": 0,
+            "diff": 0,
+            "pkt": 0,
+            "svk": false,
+            "logo": "02LA8O4TOO000000VS5489B6VUOUKLV8"
+          },
+          {
+            "pos": 1,
+            "name": "SG Rammingen-Kirchdorf",
+            "sp": 0,
+            "s": 0,
+            "u": 0,
+            "n": 0,
+            "diff": 0,
+            "pkt": 0,
+            "svk": false,
+            "logo": "00ES8GNJ2S000015VV0AG08LVUPGND5I"
+          },
+          {
+            "pos": 1,
+            "name": "SpVgg Kaufbeuren",
+            "sp": 0,
+            "s": 0,
+            "u": 0,
+            "n": 0,
+            "diff": 0,
+            "pkt": 0,
+            "svk": true,
+            "logo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
+          },
+          {
+            "pos": 1,
+            "name": "TSV Ottobeuren",
+            "sp": 0,
+            "s": 0,
+            "u": 0,
+            "n": 0,
+            "diff": 0,
+            "pkt": 0,
+            "svk": false,
+            "logo": "00ES8GNJ4400000EVV0AG08LVUPGND5I"
+          }
+        ]
       }
     ],
     "u10": [
