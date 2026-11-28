@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T23:43:28.589192+00:00",
+  "updatedAt": "2026-11-28T17:47:31.919421+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -1615,11 +1615,11 @@
           {
             "pos": 8,
             "name": "TSV 1896 Rain I",
-            "sp": 12,
+            "sp": 13,
             "s": 5,
             "u": 2,
-            "n": 5,
-            "diff": -3,
+            "n": 6,
+            "diff": -5,
             "pkt": 17,
             "svk": false,
             "logo": "00ES8GNJBK000018VV0AG08LVUPGND5I"
@@ -1650,6 +1650,18 @@
           },
           {
             "pos": 11,
+            "name": "(SG) Donau/Lech",
+            "sp": 13,
+            "s": 3,
+            "u": 0,
+            "n": 10,
+            "diff": -20,
+            "pkt": 9,
+            "svk": false,
+            "logo": "00V5PERLLS000000VV0AG811VTEQ0GTM"
+          },
+          {
+            "pos": 12,
             "name": "(SG) Erkheim/Ottobeuren/Sontheim",
             "sp": 12,
             "s": 2,
@@ -1659,18 +1671,6 @@
             "pkt": 7,
             "svk": false,
             "logo": "00ES8GNJ2S00000PVV0AG08LVUPGND5I"
-          },
-          {
-            "pos": 12,
-            "name": "(SG) Donau/Lech",
-            "sp": 12,
-            "s": 2,
-            "u": 0,
-            "n": 10,
-            "diff": -22,
-            "pkt": 6,
-            "svk": false,
-            "logo": "00V5PERLLS000000VV0AG811VTEQ0GTM"
           },
           {
             "pos": 13,
@@ -1887,48 +1887,48 @@
           {
             "pos": 1,
             "name": "TSV Königsbrunn",
-            "sp": 10,
-            "s": 8,
+            "sp": 11,
+            "s": 9,
             "u": 1,
             "n": 1,
-            "diff": 44,
-            "pkt": 25,
+            "diff": 53,
+            "pkt": 28,
             "svk": false,
             "logo": "00ES8GNJAC000007VV0AG08LVUPGND5I"
           },
           {
             "pos": 2,
             "name": "FC Kempten",
-            "sp": 10,
-            "s": 8,
+            "sp": 11,
+            "s": 9,
             "u": 0,
             "n": 2,
-            "diff": 48,
-            "pkt": 24,
+            "diff": 51,
+            "pkt": 27,
             "svk": false,
             "logo": "00ES8GNJE4000009VV0AG08LVUPGND5I"
           },
           {
             "pos": 3,
             "name": "TSV Neusäß U15",
-            "sp": 9,
+            "sp": 10,
             "s": 7,
-            "u": 1,
+            "u": 2,
             "n": 1,
             "diff": 18,
-            "pkt": 22,
+            "pkt": 23,
             "svk": false,
             "logo": "00ES8GNJKC00000TVV0AG08LVUPGND5I"
           },
           {
             "pos": 4,
             "name": "TSV 1896 Rain U15",
-            "sp": 10,
+            "sp": 11,
             "s": 6,
-            "u": 1,
+            "u": 2,
             "n": 3,
             "diff": 11,
-            "pkt": 19,
+            "pkt": 20,
             "svk": false,
             "logo": "00ES8GNJBK000018VV0AG08LVUPGND5I"
           },
@@ -1947,11 +1947,11 @@
           {
             "pos": 6,
             "name": "1. FC Sonthofen",
-            "sp": 10,
+            "sp": 11,
             "s": 4,
             "u": 4,
-            "n": 2,
-            "diff": 11,
+            "n": 3,
+            "diff": 2,
             "pkt": 16,
             "svk": false,
             "logo": "00ES8GNJFC000009VV0AG08LVUPGND5I"
@@ -1959,11 +1959,11 @@
           {
             "pos": 7,
             "name": "TSV Schwabmünchen U15",
-            "sp": 9,
+            "sp": 10,
             "s": 4,
             "u": 2,
-            "n": 3,
-            "diff": 13,
+            "n": 4,
+            "diff": 10,
             "pkt": 14,
             "svk": false,
             "logo": "00ES8GNJAC00000NVV0AG08LVUPGND5I"
