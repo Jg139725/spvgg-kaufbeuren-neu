@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:58:40.663156+00:00",
+  "updatedAt": "2026-11-29T18:15:44.755724+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -1351,17 +1351,6 @@
         "url": "https://www.bfv.de/mannschaften/-/016QFTGKJC000000VV0AG811VTSDEJ30",
         "matches": [
           {
-            "date": "2026-11-29",
-            "time": "15:30",
-            "home": "SpVgg Kaufbeuren",
-            "away": "FC Thalhofen",
-            "heim": true,
-            "typ": "Meisterschaften",
-            "wettbewerb": "U 17 (B-Jun.) Bezirksoberliga Schwaben",
-            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJFC00000FVV0AG08LVUPGND5I"
-          },
-          {
             "date": "2027-02-05",
             "time": "17:00",
             "home": "FC Füssen",
@@ -1481,9 +1470,34 @@
             "wettbewerb": "U 17 (B-Jun.) Bezirksoberliga Schwaben",
             "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
             "awayLogo": "00ES8GNJ44000004VV0AG08LVUPGND5I"
+          },
+          {
+            "date": "2027-04-23",
+            "time": "17:30",
+            "home": "SG Dirlewang/Auerbach-Stetten",
+            "away": "SpVgg Kaufbeuren",
+            "heim": false,
+            "typ": "Meisterschaften",
+            "wettbewerb": "U 17 (B-Jun.) Bezirksoberliga Schwaben",
+            "homeLogo": "00ES8GNJ2S00000MVV0AG08LVUPGND5I",
+            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
           }
         ],
         "results": [
+          {
+            "date": "2026-11-29",
+            "time": "15:30",
+            "home": "SpVgg Kaufbeuren",
+            "away": "FC Thalhofen",
+            "heim": true,
+            "typ": "Meisterschaften",
+            "wettbewerb": "U 17 (B-Jun.) Bezirksoberliga Schwaben",
+            "score": "2:3",
+            "zusatz": "",
+            "ausgang": "N",
+            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
+            "awayLogo": "00ES8GNJFC00000FVV0AG08LVUPGND5I"
+          },
           {
             "date": "2026-11-25",
             "time": "19:00",
@@ -1511,20 +1525,6 @@
             "ausgang": "N",
             "homeLogo": "00V5PERLLS000000VV0AG811VTEQ0GTM",
             "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2026-11-07",
-            "time": "13:00",
-            "home": "TSV 1896 Rain I",
-            "away": "SpVgg Kaufbeuren",
-            "heim": false,
-            "typ": "Meisterschaften",
-            "wettbewerb": "U 17 (B-Jun.) Bezirksoberliga Schwaben",
-            "score": "4:1",
-            "zusatz": "",
-            "ausgang": "N",
-            "homeLogo": "00ES8GNJBK000018VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
           }
         ],
         "table": [
@@ -1543,12 +1543,12 @@
           {
             "pos": 2,
             "name": "TSV 1874 Kottern",
-            "sp": 12,
+            "sp": 13,
             "s": 11,
-            "u": 0,
+            "u": 1,
             "n": 1,
             "diff": 39,
-            "pkt": 33,
+            "pkt": 34,
             "svk": false,
             "logo": "00ES8GNJE400000HVV0AG08LVUPGND5I"
           },
@@ -1590,6 +1590,18 @@
           },
           {
             "pos": 6,
+            "name": "FV Illertissen U16",
+            "sp": 12,
+            "s": 5,
+            "u": 3,
+            "n": 4,
+            "diff": 4,
+            "pkt": 18,
+            "svk": false,
+            "logo": "01CSGBH4NC000000VV0AG80NVU9EFVSV"
+          },
+          {
+            "pos": 7,
             "name": "TSV Bobingen U17",
             "sp": 12,
             "s": 5,
@@ -1599,18 +1611,6 @@
             "pkt": 18,
             "svk": false,
             "logo": "00ES8GNJ9400000KVV0AG08LVUPGND5I"
-          },
-          {
-            "pos": 7,
-            "name": "FV Illertissen U16",
-            "sp": 11,
-            "s": 5,
-            "u": 2,
-            "n": 4,
-            "diff": 4,
-            "pkt": 17,
-            "svk": false,
-            "logo": "01CSGBH4NC000000VV0AG80NVU9EFVSV"
           },
           {
             "pos": 8,
@@ -1675,11 +1675,11 @@
           {
             "pos": 13,
             "name": "SpVgg Kaufbeuren",
-            "sp": 12,
+            "sp": 13,
             "s": 1,
             "u": 2,
-            "n": 9,
-            "diff": -22,
+            "n": 10,
+            "diff": -23,
             "pkt": 5,
             "svk": true,
             "logo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
@@ -1687,12 +1687,12 @@
           {
             "pos": 14,
             "name": "FC Thalhofen",
-            "sp": 10,
-            "s": 0,
+            "sp": 11,
+            "s": 1,
             "u": 1,
             "n": 9,
-            "diff": -48,
-            "pkt": 1,
+            "diff": -47,
+            "pkt": 4,
             "svk": false,
             "logo": "00ES8GNJFC00000FVV0AG08LVUPGND5I"
           }
@@ -1706,17 +1706,6 @@
         "wettbewerb": "U 15 (C-Jun.) Bezirksoberliga Schwaben",
         "url": "https://www.bfv.de/mannschaften/-/016QFU6GAK000000VV0AG811VTSDEJ30",
         "matches": [
-          {
-            "date": "2026-11-29",
-            "time": "13:00",
-            "home": "SpVgg Kaufbeuren",
-            "away": "TSV Meitingen",
-            "heim": true,
-            "typ": "Meisterschaften",
-            "wettbewerb": "U 15 (C-Jun.) Bezirksoberliga Schwaben",
-            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJKC00000MVV0AG08LVUPGND5I"
-          },
           {
             "date": "2027-03-06",
             "time": "12:00",
@@ -1841,6 +1830,20 @@
         ],
         "results": [
           {
+            "date": "2026-11-29",
+            "time": "13:00",
+            "home": "SpVgg Kaufbeuren",
+            "away": "TSV Meitingen",
+            "heim": true,
+            "typ": "Meisterschaften",
+            "wettbewerb": "U 15 (C-Jun.) Bezirksoberliga Schwaben",
+            "score": "1:7",
+            "zusatz": "",
+            "ausgang": "N",
+            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
+            "awayLogo": "00ES8GNJKC00000MVV0AG08LVUPGND5I"
+          },
+          {
             "date": "2026-11-21",
             "time": "11:30",
             "home": "TSV Schwabmünchen U15",
@@ -1867,20 +1870,6 @@
             "ausgang": "N",
             "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
             "awayLogo": "00ES8GNJ7S000004VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2026-11-01",
-            "time": "13:00",
-            "home": "SpVgg Kaufbeuren",
-            "away": "1. FC Sonthofen",
-            "heim": true,
-            "typ": "Meisterschaften",
-            "wettbewerb": "U 15 (C-Jun.) Bezirksoberliga Schwaben",
-            "score": "3:11",
-            "zusatz": "",
-            "ausgang": "N",
-            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJFC000009VV0AG08LVUPGND5I"
           }
         ],
         "table": [
@@ -1994,6 +1983,18 @@
           },
           {
             "pos": 10,
+            "name": "TSV Meitingen",
+            "sp": 10,
+            "s": 2,
+            "u": 2,
+            "n": 6,
+            "diff": -14,
+            "pkt": 8,
+            "svk": false,
+            "logo": "00ES8GNJKC00000MVV0AG08LVUPGND5I"
+          },
+          {
+            "pos": 11,
             "name": "DJK Göggingen U15 I",
             "sp": 10,
             "s": 2,
@@ -2005,25 +2006,13 @@
             "logo": "00ES8GNJ7S00000QVV0AG08LVUPGND5I"
           },
           {
-            "pos": 11,
-            "name": "TSV Meitingen",
-            "sp": 9,
-            "s": 1,
-            "u": 2,
-            "n": 6,
-            "diff": -20,
-            "pkt": 5,
-            "svk": false,
-            "logo": "00ES8GNJKC00000MVV0AG08LVUPGND5I"
-          },
-          {
             "pos": 12,
             "name": "SpVgg Kaufbeuren",
-            "sp": 10,
+            "sp": 11,
             "s": 0,
             "u": 0,
-            "n": 10,
-            "diff": -77,
+            "n": 11,
+            "diff": -83,
             "pkt": 0,
             "svk": true,
             "logo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
@@ -2623,186 +2612,54 @@
       {
         "label": "E-Jugend Halle",
         "bfvName": "SpVgg Kaufbeuren",
-        "wettbewerb": "Vorrunde Allgäuer Hallenmeisterschaft 2026/2027",
+        "wettbewerb": "",
         "url": "https://www.bfv.de/mannschaften/-/02JGRP01SK000000VS5489B2VU644FQC",
-        "matches": [
-          {
-            "date": "2026-11-29",
-            "time": "10:08",
-            "home": "FC 98 Auerbach-Stetten",
-            "away": "SpVgg Kaufbeuren",
-            "heim": false,
-            "typ": "Hallenturniere (Futsal)",
-            "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
-            "homeLogo": "00ES8GNJ2S00000BVV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "10:48",
-            "home": "SpVgg Kaufbeuren",
-            "away": "SG Rammingen-Kirchdorf",
-            "heim": true,
-            "typ": "Hallenturniere (Futsal)",
-            "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
-            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJ2S000015VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "11:28",
-            "home": "FC 07 Memmingen",
-            "away": "SpVgg Kaufbeuren",
-            "heim": false,
-            "typ": "Hallenturniere (Futsal)",
-            "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
-            "homeLogo": "00ES8GNJ44000004VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "12:00",
-            "home": "SpVgg Kaufbeuren",
-            "away": "FSV Dirlewang",
-            "heim": true,
-            "typ": "Hallenturniere (Futsal)",
-            "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
-            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJ2S00000MVV0AG08LVUPGND5I"
-          },
+        "matches": [],
+        "results": [
           {
             "date": "2026-11-29",
             "time": "12:24",
-            "home": "TSV Ottobeuren",
-            "away": "SpVgg Kaufbeuren",
-            "heim": false,
-            "typ": "Hallenturniere (Futsal)",
-            "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
-            "homeLogo": "00ES8GNJ4400000EVV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "12:48",
-            "home": "SpVgg Kaufbeuren",
-            "away": "SG Amberg-Wiedergeltingen 1",
-            "heim": true,
-            "typ": "Hallenturniere (Futsal)",
-            "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
-            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
-            "awayLogo": "02LA8O4TOO000000VS5489B6VUOUKLV8"
-          },
-          {
-            "date": "2026-11-29",
-            "time": "13:12",
             "home": "SpVgg Kaufbeuren",
             "away": "(SG) Bedernau",
             "heim": true,
             "typ": "Hallenturniere (Futsal)",
             "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
+            "score": "0:1",
+            "zusatz": "",
+            "ausgang": "N",
             "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
             "awayLogo": "00ES8GNJ2S00000EVV0AG08LVUPGND5I"
+          },
+          {
+            "date": "2026-11-29",
+            "time": "12:06",
+            "home": "SpVgg Kaufbeuren",
+            "away": "SG Amberg-Wiedergeltingen 1",
+            "heim": true,
+            "typ": "Hallenturniere (Futsal)",
+            "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
+            "score": "0:0",
+            "zusatz": "",
+            "ausgang": "U",
+            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
+            "awayLogo": "02LA8O4TOO000000VS5489B6VUOUKLV8"
+          },
+          {
+            "date": "2026-11-29",
+            "time": "11:48",
+            "home": "TSV Ottobeuren",
+            "away": "SpVgg Kaufbeuren",
+            "heim": false,
+            "typ": "Hallenturniere (Futsal)",
+            "wettbewerb": "Turnier2-Quali E-Jugend -Oberbeuren",
+            "score": "0:2",
+            "zusatz": "",
+            "ausgang": "S",
+            "homeLogo": "00ES8GNJ4400000EVV0AG08LVUPGND5I",
+            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
           }
         ],
-        "results": [],
-        "table": [
-          {
-            "pos": 1,
-            "name": "(SG) Bedernau",
-            "sp": 0,
-            "s": 0,
-            "u": 0,
-            "n": 0,
-            "diff": 0,
-            "pkt": 0,
-            "svk": false,
-            "logo": "00ES8GNJ2S00000EVV0AG08LVUPGND5I"
-          },
-          {
-            "pos": 1,
-            "name": "FC 07 Memmingen",
-            "sp": 0,
-            "s": 0,
-            "u": 0,
-            "n": 0,
-            "diff": 0,
-            "pkt": 0,
-            "svk": false,
-            "logo": "00ES8GNJ44000004VV0AG08LVUPGND5I"
-          },
-          {
-            "pos": 1,
-            "name": "FC 98 Auerbach-Stetten",
-            "sp": 0,
-            "s": 0,
-            "u": 0,
-            "n": 0,
-            "diff": 0,
-            "pkt": 0,
-            "svk": false,
-            "logo": "00ES8GNJ2S00000BVV0AG08LVUPGND5I"
-          },
-          {
-            "pos": 1,
-            "name": "FSV Dirlewang",
-            "sp": 0,
-            "s": 0,
-            "u": 0,
-            "n": 0,
-            "diff": 0,
-            "pkt": 0,
-            "svk": false,
-            "logo": "00ES8GNJ2S00000MVV0AG08LVUPGND5I"
-          },
-          {
-            "pos": 1,
-            "name": "SG Amberg-Wiedergeltingen 1",
-            "sp": 0,
-            "s": 0,
-            "u": 0,
-            "n": 0,
-            "diff": 0,
-            "pkt": 0,
-            "svk": false,
-            "logo": "02LA8O4TOO000000VS5489B6VUOUKLV8"
-          },
-          {
-            "pos": 1,
-            "name": "SG Rammingen-Kirchdorf",
-            "sp": 0,
-            "s": 0,
-            "u": 0,
-            "n": 0,
-            "diff": 0,
-            "pkt": 0,
-            "svk": false,
-            "logo": "00ES8GNJ2S000015VV0AG08LVUPGND5I"
-          },
-          {
-            "pos": 1,
-            "name": "SpVgg Kaufbeuren",
-            "sp": 0,
-            "s": 0,
-            "u": 0,
-            "n": 0,
-            "diff": 0,
-            "pkt": 0,
-            "svk": true,
-            "logo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
-          },
-          {
-            "pos": 1,
-            "name": "TSV Ottobeuren",
-            "sp": 0,
-            "s": 0,
-            "u": 0,
-            "n": 0,
-            "diff": 0,
-            "pkt": 0,
-            "svk": false,
-            "logo": "00ES8GNJ4400000EVV0AG08LVUPGND5I"
-          }
-        ]
+        "table": []
       }
     ],
     "u10": [
