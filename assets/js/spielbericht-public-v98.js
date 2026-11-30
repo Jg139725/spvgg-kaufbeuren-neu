@@ -23,6 +23,8 @@
   .sr-game .d{font-size:13px;color:#65758a;line-height:1.3}.sr-game .d strong{display:block;color:#0c1a30;font-size:14px}
   .sr-game .h{text-align:right;font-weight:700}.sr-game .a{font-weight:700}
   .sr-game .own{color:#075eb8}
+  .sr-game.has-rep{cursor:pointer;transition:border-color .15s,box-shadow .15s}
+  .sr-game.has-rep:hover,.sr-game.has-rep:focus-visible{border-color:#075eb8;box-shadow:0 4px 14px rgba(7,94,184,.12);outline:none}
   .sr-res{justify-self:center;font-weight:900;font-size:18px;padding:6px 10px;border-radius:10px;background:#eef5fc;color:#061d42;min-width:56px;text-align:center}
   .sr-res.win{background:#e4f6ea;color:#16723a}.sr-res.loss{background:#fdeceb;color:#b42318}.sr-res.draw{background:#f1f3f6;color:#3d4a5c}
   .sr-btn{justify-self:end;border:0;border-radius:999px;background:#075eb8;color:#fff;font-weight:800;padding:9px 14px;cursor:pointer;font:inherit;font-size:13px;font-weight:800}
@@ -36,7 +38,7 @@
   .sr-score .t{font-weight:800;font-size:clamp(15px,2.6vw,20px)}.sr-score .t:first-child{text-align:right}
   .sr-score .r{font-size:clamp(32px,6vw,46px);font-weight:900;line-height:1;text-align:center}
   .sr-score .r small{display:block;font-size:12px;font-weight:700;opacity:.75;margin-top:6px}
-  .sr-close{position:absolute;top:12px;right:12px;border:0;background:rgba(255,255,255,.15);color:#fff;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer}
+  .sr-close{z-index:3;position:absolute;top:12px;right:12px;border:0;background:rgba(255,255,255,.15);color:#fff;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer}
   .sr-facts{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;opacity:.85;margin-top:14px;justify-content:center}
   .sr-body{padding:22px 26px 28px}
   .sr-body h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#65758a;margin:22px 0 10px}
@@ -96,16 +98,20 @@
     const list = showAll ? rows : rows.slice(0, 8);
     root.innerHTML = `<div class="sr-list">${list.map((x, i) => {
       const g = x.game, rep = x.report, score = (rep && rep.score) || g.score;
-      return `<article class="sr-game" id="bericht-${esc(g.date)}">
+      return `<article class="sr-game${rep ? ' has-rep' : ''}" id="bericht-${esc(g.date)}" data-i="${i}"${rep ? ' tabindex="0" role="button" aria-label="Spielbericht öffnen"' : ''}>
         <div class="d"><strong>${esc(fmt(g.date))}</strong>${esc(g.time ? g.time + ' Uhr' : '')}</div>
         <div class="h${isOwn(g.home) ? ' own' : ''}">${esc(g.home)}</div>
         <div class="sr-res ${resultClass(g.home, g.away, score)}">${esc(score || '–:–')}</div>
         <div class="a${isOwn(g.away) ? ' own' : ''}">${esc(g.away)}</div>
-        <button type="button" class="sr-btn" data-i="${i}"${rep ? '' : ' disabled'}>${rep ? 'Spielbericht' : 'Kein Bericht'}</button>
+        <button type="button" class="sr-btn" data-i="${i}"${rep ? ' tabindex="-1"' : ' disabled'}>${rep ? 'Spielbericht' : 'Kein Bericht'}</button>
       </article>`;
     }).join('') || '<p class="sr-empty">Noch keine Ergebnisse vorhanden.</p>'}</div>
     ${!showAll && rows.length > 8 ? `<button type="button" class="sr-more">Alle ${rows.length} Ergebnisse anzeigen</button>` : ''}`;
-    root.querySelectorAll('.sr-btn[data-i]').forEach(b => b.onclick = () => openReport(list[+b.dataset.i]));
+    root.querySelectorAll('.sr-game.has-rep').forEach(row => {
+      const open = () => openReport(list[+row.dataset.i]);
+      row.onclick = open;
+      row.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
+    });
     const more = root.querySelector('.sr-more');
     if (more) more.onclick = () => { showAll = true; renderList(); };
   }
