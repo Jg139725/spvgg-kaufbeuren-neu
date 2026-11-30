@@ -27,7 +27,7 @@ LOGO_URL = "https://app.bfv.de/export.media/-/action/getLogo/format/7/id/"
 HEAD = {"User-Agent": "Mozilla/5.0 (compatible; SVK-Website/1.0; +https://spvgg-kaufbeuren.de)"}
 SVK = "Kaufbeuren"
 MAX_SPIELE = 12  # die Seite zeigt die nächsten 3; Reserve, falls der Abruf mal ausfällt
-MAX_ERGEBNISSE = 3  # letzte Ergebnisse je Mannschaft
+MAX_ERGEBNISSE = 40  # ganze Saison (für Spielberichte); die Mannschaftsseiten zeigen weiterhin nur die letzten 3
 ERGEBNIS = re.compile(r"^(\d{1,2}):(\d{1,2})(?: (n\.?E\.?|n\.?V\.?))?$")
 
 # Schlüssel der Seite -> BFV-Mannschaften, die dort angezeigt werden
@@ -146,7 +146,7 @@ def load_team(label, team_id):
     matches.sort(key=lambda g: (g["date"], g["time"] or "99:99"))
     results.sort(key=lambda g: (g["date"], g["time"] or "00:00"), reverse=True)
     matches, results = matches[:MAX_SPIELE], results[:MAX_ERGEBNISSE]
-    for spiel in matches + results:  # Wappen nur für Spiele, die wirklich angezeigt werden
+    for spiel in matches + results[:3]:  # Wappen nur für Spiele, die wirklich angezeigt werden
         m = roh[id(spiel)]
         spiel["homeLogo"] = logo(m.get("homeClubId"), m.get("homeLogoPrivate"))
         spiel["awayLogo"] = logo(m.get("guestClubId"), m.get("guestLogoPrivate"))

@@ -8,6 +8,7 @@
   if (!root) return;
   const team = root.dataset.team || 'herren1';
   const src = root.dataset.games || '';
+  const bfvKey = root.dataset.bfvKey || ''; // Schlüssel in data/jugend-bfv.json (herren2, frauen, u17 …)
   const OWN = 'Kaufbeuren';
   const esc = v => String(v ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
   const validScore = s => /^\d{1,2}:\d{1,2}$/.test(String(s || '').trim());
@@ -19,10 +20,17 @@
   const css = document.createElement('style');
   css.textContent = `
   .sr-list{display:grid;gap:10px}
+  [data-sr-wrap][hidden]{display:none}
+  .sr-section{padding:60px 0;background:#f2f6fb}.sr-section .sr-inner{width:min(1180px,calc(100% - 40px));margin:0 auto}
+  .sr-block{margin:44px 0}
+  .sr-kicker{font-size:12px;font-weight:900;letter-spacing:.13em;text-transform:uppercase;color:#075eb8}
+  .sr-title{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:6px 0 8px;color:#061d42}
+  .sr-sub{color:#65758a;margin:0 0 18px}
   .sr-game{display:grid;grid-template-columns:130px minmax(0,1fr) 70px minmax(0,1fr) 150px;align-items:center;gap:16px;background:#fff;border:1px solid #dce5ef;border-radius:16px;padding:14px 18px}
   .sr-game .d{font-size:13px;color:#65758a;line-height:1.3}.sr-game .d strong{display:block;color:#0c1a30;font-size:14px}
   .sr-game .h{text-align:right;font-weight:700}.sr-game .a{font-weight:700}
   .sr-game .own{color:#075eb8}
+  .sr-lbl{display:inline-block;margin-top:3px;font-size:11px;font-weight:800;color:#075eb8;background:#eef5fc;border-radius:6px;padding:1px 6px}
   .sr-game.has-rep{cursor:pointer;transition:border-color .15s,box-shadow .15s}
   .sr-game.has-rep:hover,.sr-game.has-rep:focus-visible{border-color:#075eb8;box-shadow:0 4px 14px rgba(7,94,184,.12);outline:none}
   .sr-res{justify-self:center;font-weight:900;font-size:18px;padding:6px 10px;border-radius:10px;background:#eef5fc;color:#061d42;min-width:56px;text-align:center}
@@ -70,13 +78,16 @@
     const r = await fetch(src + (src.includes('?') ? '&' : '?') + 'cb=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) return [];
     const d = await r.json();
-    const all = [...(d.allGames || []), ...(d.lastGame ? [d.lastGame] : [])];
+    const groups = bfvKey ? ((d.teams && d.teams[bfvKey]) || []) : [];
+    const multi = groups.filter(g => (g.results || []).length).length > 1;
+    const all = [...(d.allGames || []), ...(d.lastGame ? [d.lastGame] : []),
+      ...groups.flatMap(g => (g.results || []).map(x => ({ ...x, label: multi ? g.label : '' })))];
     const seen = new Set(), out = [];
     all.forEach(g => {
       if (!g || !g.date || !validScore(g.score) || g.status === 'abgesagt') return;
       const k = `${g.date}|${g.home}|${g.away}`;
       if (seen.has(k)) return; seen.add(k);
-      out.push({ date: g.date, time: g.time || '', home: g.home, away: g.away, score: g.score, venue: g.venue || '' });
+      out.push({ date: g.date, time: g.time || '', home: g.home, away: g.away, score: g.score, venue: g.venue || '', label: g.label || '', zusatz: g.zusatz || '' });
     });
     return out;
   }
@@ -99,9 +110,9 @@
     root.innerHTML = `<div class="sr-list">${list.map((x, i) => {
       const g = x.game, rep = x.report, score = (rep && rep.score) || g.score;
       return `<article class="sr-game${rep ? ' has-rep' : ''}" id="bericht-${esc(g.date)}" data-i="${i}"${rep ? ' tabindex="0" role="button" aria-label="Spielbericht öffnen"' : ''}>
-        <div class="d"><strong>${esc(fmt(g.date))}</strong>${esc(g.time ? g.time + ' Uhr' : '')}</div>
+        <div class="d"><strong>${esc(fmt(g.date))}</strong>${esc(g.time ? g.time + ' Uhr' : '')}${g.label ? `<br><span class="sr-lbl">${esc(g.label)}</span>` : ''}</div>
         <div class="h${isOwn(g.home) ? ' own' : ''}">${esc(g.home)}</div>
-        <div class="sr-res ${resultClass(g.home, g.away, score)}">${esc(score || '–:–')}</div>
+        <div class="sr-res ${resultClass(g.home, g.away, score)}">${esc(score || '–:–')}${g.zusatz ? `<small style="display:block;font-size:10px;font-weight:700">${esc(g.zusatz)}</small>` : ''}</div>
         <div class="a${isOwn(g.away) ? ' own' : ''}">${esc(g.away)}</div>
         <button type="button" class="sr-btn" data-i="${i}"${rep ? ' tabindex="-1"' : ' disabled'}>${rep ? 'Spielbericht' : 'Kein Bericht'}</button>
       </article>`;
@@ -187,6 +198,8 @@
     rows.sort((p, q) => q.game.date.localeCompare(p.game.date));
     const m = location.hash.match(/^#bericht-(\d{4}-\d{2}-\d{2})$/);
     if (m) { const i = rows.findIndex(x => x.game.date === m[1]); if (i >= 8) showAll = true; }
+    const wrap = root.closest('[data-sr-wrap]');
+    if (wrap) { if (!rows.length) return; wrap.hidden = false; } // Abschnitt nur zeigen, wenn es Ergebnisse gibt
     renderList();
     if (m) { const x = rows.find(r => r.game.date === m[1] && r.report); if (x) openReport(x); }
   }

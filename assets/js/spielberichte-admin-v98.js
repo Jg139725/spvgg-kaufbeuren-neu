@@ -8,7 +8,8 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[m]));
   const fmtDate = iso => { const p = String(iso || '').split('-'); return p.length === 3 ? `${p[2]}.${p[1]}.${p[0]}` : iso; };
-  const TEAMS = { herren1: '1. Herren', herren2: '2. Herren', frauen: 'Frauen' };
+  const TEAMS = { herren1: '1. Herren', herren2: '2. Herren', frauen: 'Frauen', u19: 'U19 (A-Jugend)', u17: 'U17 (B-Jugend)', u15: 'U15 (C-Jugend)', u13: 'U13 (D1-Jugend)', u12: 'U12 (D2/D3-Jugend)', u11: 'U11 (E1-Jugend)', u10: 'U10 (E2-Jugend)', u09: 'U9 (F1-Jugend)', u08: 'U8 (F2-Jugend)', 'g-jugend': 'G-Jugend', maedels: 'Mädels' };
+  const JUGEND = ['u19', 'u17', 'u15', 'u13', 'u12', 'u11', 'u10', 'u09', 'u08', 'g-jugend', 'maedels'];
   const OWN = 'Kaufbeuren';
   const isOwn = name => String(name || '').includes(OWN);
   const validScore = s => /^\d{1,2}:\d{1,2}$/.test(String(s || '').trim());
@@ -55,7 +56,7 @@
   const panel = document.createElement('section');
   panel.id = 'mrPanel'; panel.className = 'hidden';
   panel.innerHTML = `
-    <div class="toolbar"><div><strong>Spielberichte</strong><div class="meta">Zu jedem Spiel Tore, Startelf, Bank, Wechsel und Karten eintragen. Erscheint auf der Spielplan-Seite unter „Ergebnisse“.</div></div>
+    <div class="toolbar"><div><strong>Spielberichte</strong><div class="meta">Zu jedem Spiel Tore, Startelf, Bank, Wechsel und Karten eintragen. Erscheint auf der jeweiligen Mannschaftsseite unter „Ergebnisse &amp; Spielberichte“.</div></div>
       <div class="mr-btns"><select id="mrTeam" style="margin:0;width:auto"></select><button type="button" id="mrNew">+ Spiel manuell</button></div></div>
     <p id="mrMsg" class="meta"></p><div id="mrList"></div>`;
   tabs.after(panel);
@@ -169,20 +170,23 @@
   }
   async function loadGames() {
     games = [];
-    const src = { herren1: '../data/herren-spielplan.json', frauen: '../data/frauen-spiele.json' }[team];
-    if (!src) return;
+    // 1. Herren: eigene Spieldatei mit ganzer Saison; alle anderen: Ergebnisse aus data/jugend-bfv.json
+    const src = team === 'herren1' ? '../data/herren-spielplan.json' : '../data/jugend-bfv.json';
     try {
       const r = await fetch(src + '?cb=' + Date.now(), { cache: 'no-store' });
       if (!r.ok) return;
       const d = await r.json();
-      const all = [...(d.allGames || []), ...(d.fixtures || []), ...(d.lastGame ? [d.lastGame] : [])];
+      const groups = team === 'herren1' ? [] : ((d.teams && d.teams[team]) || []);
+      const multi = groups.length > 1;
+      const all = [...(d.allGames || []), ...(d.fixtures || []), ...(d.lastGame ? [d.lastGame] : []),
+        ...groups.flatMap(gr => (gr.results || []).map(x => ({ ...x, label: multi ? gr.label : '' })))];
       const today = new Date().toISOString().slice(0, 10);
       const seen = new Set();
       all.forEach(g => {
         if (!g || !g.date || g.date > today || g.status === 'abgesagt' || g.cancelled) return;
         const k = `${g.date}|${g.home}|${g.away}`;
         if (seen.has(k)) return; seen.add(k);
-        games.push({ date: g.date, time: g.time || '', home: g.home, away: g.away, score: validScore(g.score) ? g.score : '', venue: g.venue || '' });
+        games.push({ date: g.date, time: g.time || '', home: g.home, away: g.away, score: validScore(g.score) ? g.score : '', venue: g.venue || '', competition: g.wettbewerb || '', label: g.label || '' });
       });
     } catch (_) { }
   }
@@ -204,7 +208,7 @@
     $('mrList').innerHTML = rows.map((x, i) => {
       const g = x.game, r = x.report;
       const badge = r ? (r.published ? '<span class="mr-badge ok">Bericht online</span>' : '<span class="mr-badge draft">Entwurf</span>') : '<span class="mr-badge none">kein Bericht</span>';
-      return `<div class="mr-row"><div><strong>${esc(fmtDate(g.date))}</strong><div class="meta">${esc(g.time || '')}</div></div>
+      return `<div class="mr-row"><div><strong>${esc(fmtDate(g.date))}</strong><div class="meta">${esc(g.time || '')}${g.label ? ' · ' + esc(g.label) : ''}</div></div>
         <div>${esc(g.home)} <span class="mr-score">${esc((r && r.score) || g.score || '–:–')}</span> ${esc(g.away)} ${badge}</div>
         <div class="mr-btns"><button type="button" data-open="${i}">${r ? 'Bearbeiten' : 'Bericht anlegen'}</button>${r ? `<button type="button" class="delete" data-del="${esc(r.id)}">Löschen</button>` : ''}</div></div>`;
     }).join('') || '<p class="meta">Noch keine gespielten Spiele vorhanden. Über „+ Spiel manuell“ kannst du ein Spiel selbst anlegen.</p>';
@@ -223,7 +227,7 @@
     $('mrAway').value = v.away || g.away || '';
     $('mrScore').value = v.score || g.score || '';
     $('mrHalftime').value = v.halftime || '';
-    $('mrCompetition').value = v.competition || '';
+    $('mrCompetition').value = v.competition || g.competition || '';
     $('mrVenue').value = v.venue || g.venue || '';
     $('mrReferee').value = v.referee || '';
     $('mrAttendance').value = v.attendance ?? '';
@@ -298,7 +302,8 @@
   /* ---------- Tabs & Rollen ---------- */
   const OTHER_PANELS = ['newsPanel', 'trainingPanel', 'trainersPanel', 'foerdervereinPanel', 'damenCmsPanel'];
   function allowedTeams() {
-    if (['admin', 'editor'].includes(role)) return ['herren1', 'herren2', 'frauen'];
+    if (['admin', 'editor'].includes(role)) return Object.keys(TEAMS);
+    if (role === 'jugend_redaktion') return JUGEND;
     if (role === 'herren_news_redaktion') return ['herren1', 'herren2'];
     if (role === 'damen_redaktion') return ['frauen'];
     return [];
