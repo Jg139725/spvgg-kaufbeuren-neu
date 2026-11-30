@@ -13,10 +13,12 @@ body{margin:0;background:var(--soft);color:#0c1a30;font-family:Inter,Arial,sans-
 @media(max-width:700px){.v34p-game{grid-template-columns:1fr;grid-template-rows:auto;text-align:center;gap:10px;padding:18px}.v34p-game .date,.v34p-game b,.v34p-game .venue{grid-column:1;grid-row:auto}.v34p-game .date{min-height:auto}.v34p-game>strong{align-self:auto}.v34p-game strong:last-of-type{text-align:center}.v34p-game .venue{grid-column:1}.v34p-head{align-items:flex-start;flex-direction:column}}
 </style><link rel="stylesheet" href="../assets/css/svk-responsive-v74.css?v=74"></head><body>
 <header class="sub-header"></header>
-<section class="v34p-hero"><div class="v34p-wrap"><span class="v34p-kicker">SpVgg Kaufbeuren · 1. Herren</span><h1>Spielplan & Tabelle</h1><p>Alle kommenden Spiele und die aktuelle Tabelle – automatisch aus den offiziellen Spieldaten aktualisiert.</p><div class="v34p-tabs"><a href="erste.html">1. Herren</a><a href="kader.html">Kader</a><a href="../index.html">Startseite</a></div></div></section>
+<section class="v34p-hero"><div class="v34p-wrap"><span class="v34p-kicker">SpVgg Kaufbeuren · 1. Herren</span><h1>Spielplan & Tabelle</h1><p>Alle kommenden Spiele und die aktuelle Tabelle – automatisch aus den offiziellen Spieldaten aktualisiert.</p><div class="v34p-tabs"><a href="erste.html">1. Herren</a><a href="#ergebnisse">Ergebnisse</a><a href="kader.html">Kader</a><a href="../index.html">Startseite</a></div></div></section>
 <main class="v34p-main"><div class="v34p-wrap"><div class="v34p-head"><h2>Kommende Spiele</h2><span id="v34-updated">Daten werden geladen …</span></div><div id="v34-fixtures">Spiele werden geladen …</div>
+<section class="v34p-section" id="ergebnisse"><div class="v34p-head"><h2>Ergebnisse &amp; Spielberichte</h2><span>Tore, Startelf und Bank zu jedem Spiel</span></div><div id="svk-results" data-team="herren1" data-games="../data/herren-spielplan.json"></div></section>
 <section class="v34p-section"><div class="v34p-head"><h2>Aktuelle Tabelle</h2><span>BZL Schwaben Süd</span></div><div class="v34p-tablebox"><table class="v34p-table"><thead><tr><th>Pl.</th><th>Verein</th><th>Sp.</th><th>S</th><th>U</th><th>N</th><th>Tore</th><th>Diff.</th><th>Pkt.</th></tr></thead><tbody id="v34-table"></tbody></table></div></section></div></main>
 <script src="../assets/js/svk-global-header.js?v=97"></script>
+<script src="../assets/js/supabase-config.js"></script><script src="../assets/js/spielbericht-public-v98.js?v=98"></script>
 <script>
 const E=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const F=v=>{const p=String(v||"").slice(0,10).split("-");return p.length===3?p[2]+"."+p[1]+"."+p[0]:v||""};
