@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:05:19.911389+00:00",
+  "updatedAt": "2026-12-03T03:03:52.489748+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -109,6 +109,17 @@
             "awayLogo": "00ES8GNJ9400000BVV0AG08LVUPGND5I"
           },
           {
+            "date": "2027-04-21",
+            "time": "19:30",
+            "home": "SpVgg Kaufbeuren",
+            "away": "TSV Merching",
+            "heim": true,
+            "typ": "Meisterschaften",
+            "wettbewerb": "BZL Schwaben Süd",
+            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
+            "awayLogo": "00ES8GNJAC00000EVV0AG08LVUPGND5I"
+          },
+          {
             "date": "2027-04-24",
             "time": "14:00",
             "home": "FC Königsbrunn",
@@ -129,17 +140,6 @@
             "wettbewerb": "BZL Schwaben Süd",
             "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
             "awayLogo": "00IT1UKMFK000000VTVG0001VS9ID3IA"
-          },
-          {
-            "date": "2027-05-08",
-            "time": "15:30",
-            "home": "FC Thalhofen",
-            "away": "SpVgg Kaufbeuren",
-            "heim": false,
-            "typ": "Meisterschaften",
-            "wettbewerb": "BZL Schwaben Süd",
-            "homeLogo": "00ES8GNJFC00000FVV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
           }
         ],
         "results": [
