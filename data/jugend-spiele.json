@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:46:43.797583+00:00",
+  "updatedAt": "2026-12-04T22:43:03.401137+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-06",
   "games": [
@@ -793,6 +793,24 @@
         "maedels"
       ],
       "id": "2027-02-28-14-00-b-juniorinnen-tsv-gilching-argelsried-u17-w-spvgg-kaufbeuren"
+    },
+    {
+      "altersklasse": "B-Junioren",
+      "typ": "Punktspiel",
+      "wettbewerb": "Bezirksoberliga",
+      "date": "2027-03-05",
+      "time": "19:00",
+      "home": "SpVgg Kaufbeuren",
+      "away": "FC 1920 Gundelfingen U17",
+      "venue": "Parkstadion Kaufbeuren,Berliner Platz 6,87600 Kaufbeuren",
+      "geaendert": false,
+      "heim": true,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "FC 1920 Gundelfingen U17",
+      "teams": [
+        "u17"
+      ],
+      "id": "2027-03-05-19-00-b-junioren-spvgg-kaufbeuren-fc-1920-gundelfingen-u17"
     }
   ]
 }
