@@ -29,6 +29,18 @@
       "url": "https://www.bfv.de/ergebnisse/spiel/-/032OB6JG08000000VS5489BUVT7T9F23"
     },
     {
+      "id": "032TLNINK4000000VS5489BTVV1E3JJR",
+      "date": "2027-03-07",
+      "time": "15:30",
+      "home": "FFC Wacker München U17",
+      "away": "SpVgg Kaufbeuren",
+      "score": null,
+      "venue": "BSA Demleitnerstraße, Kunstrasen | Demleitnerstr. 2 | 81371 München",
+      "status": "",
+      "cancelled": false,
+      "url": "https://www.bfv.de/ergebnisse/spiel/-/032TLNINK4000000VS5489BTVV1E3JJR"
+    },
+    {
       "id": "031FPO43NO000000VS5489BUVSJ4CRAP",
       "date": "2027-03-13",
       "time": "16:00",
@@ -51,18 +63,6 @@
       "status": "",
       "cancelled": false,
       "url": "https://www.bfv.de/ergebnisse/spiel/-/031FPO49PK000000VS5489BUVSJ4CRAP"
-    },
-    {
-      "id": "031FPO491S000000VS5489BUVSJ4CRAP",
-      "date": "2027-04-03",
-      "time": "17:00",
-      "home": "TSV Sielenbach",
-      "away": "SpVgg Kaufbeuren",
-      "score": null,
-      "venue": "Sportplatz TSV Sielenbach | Gartenstr. 22 | 86577 Sielenbach",
-      "status": "",
-      "cancelled": false,
-      "url": "https://www.bfv.de/ergebnisse/spiel/-/031FPO491S000000VS5489BUVSJ4CRAP"
     }
   ],
   "nextGame": {
@@ -212,5 +212,5 @@
       "points": 1
     }
   ],
-  "updatedAt": "2026-11-22T23:42:50+00:00"
+  "updatedAt": "2026-12-05T12:23:50+00:00"
 }
