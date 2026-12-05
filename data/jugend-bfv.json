@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:03:52.489748+00:00",
+  "updatedAt": "2026-12-05T18:23:20.018459+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -1164,6 +1164,17 @@
             "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
           },
           {
+            "date": "2027-03-07",
+            "time": "15:30",
+            "home": "FFC Wacker München U17",
+            "away": "SpVgg Kaufbeuren",
+            "heim": false,
+            "typ": "Freundschaftsspiele",
+            "wettbewerb": "FS/BM/L-FS/BAY/1",
+            "homeLogo": "00ES8GNHEC00000AVV0AG08LVUPGND5I",
+            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
+          },
+          {
             "date": "2027-03-13",
             "time": "16:00",
             "home": "SpVgg Kaufbeuren",
@@ -1261,17 +1272,6 @@
             "wettbewerb": "Frauen BOL",
             "homeLogo": "00ES8GNJLK000001VV0AG08LVUPGND5I",
             "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2027-05-29",
-            "time": "16:00",
-            "home": "SpVgg Kaufbeuren",
-            "away": "SV Wattenweiler 1",
-            "heim": true,
-            "typ": "Meisterschaften",
-            "wettbewerb": "Frauen BOL",
-            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJLK000001VV0AG08LVUPGND5I"
           }
         ],
         "results": [
@@ -2740,12 +2740,12 @@
           {
             "pos": 3,
             "name": "TSV Neusäß U15",
-            "sp": 10,
-            "s": 7,
+            "sp": 11,
+            "s": 8,
             "u": 2,
             "n": 1,
-            "diff": 18,
-            "pkt": 23,
+            "diff": 23,
+            "pkt": 26,
             "svk": false,
             "logo": "00ES8GNJKC00000TVV0AG08LVUPGND5I"
           },
@@ -2788,11 +2788,11 @@
           {
             "pos": 7,
             "name": "TSV Schwabmünchen U15",
-            "sp": 10,
+            "sp": 11,
             "s": 4,
             "u": 2,
-            "n": 4,
-            "diff": 10,
+            "n": 5,
+            "diff": 5,
             "pkt": 14,
             "svk": false,
             "logo": "00ES8GNJAC00000NVV0AG08LVUPGND5I"

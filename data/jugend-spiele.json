@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:22:55.221636+00:00",
+  "updatedAt": "2026-12-05T18:23:08.939299+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-06",
   "games": [
@@ -793,6 +793,24 @@
         "u17"
       ],
       "id": "2027-03-05-19-00-b-junioren-spvgg-kaufbeuren-fc-1920-gundelfingen-u17"
+    },
+    {
+      "altersklasse": "C-Junioren",
+      "typ": "Punktspiel",
+      "wettbewerb": "Bezirksoberliga",
+      "date": "2027-03-06",
+      "time": "12:00",
+      "home": "TSV 1909 Gersthofen U15",
+      "away": "SpVgg Kaufbeuren",
+      "venue": "Sport-Arena Gersthofen (KR1),Sportallee 12,86368 Gersthofen",
+      "geaendert": false,
+      "heim": false,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "TSV 1909 Gersthofen U15",
+      "teams": [
+        "u15"
+      ],
+      "id": "2027-03-06-12-00-c-junioren-tsv-1909-gersthofen-u15-spvgg-kaufbeuren"
     }
   ]
 }
