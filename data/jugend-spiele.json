@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-04T22:43:03.401137+00:00",
+  "updatedAt": "2026-12-05T08:22:55.221636+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-06",
   "games": [
-    {
-      "altersklasse": "B-Junioren",
-      "typ": "Punktspiel",
-      "wettbewerb": "Bezirksoberliga",
-      "date": "2026-11-13",
-      "time": "19:00",
-      "home": "SpVgg Kaufbeuren",
-      "away": "TSV 1874 Kottern",
-      "venue": "Parkstadion Kaufbeuren,Berliner Platz 6,87600 Kaufbeuren",
-      "geaendert": false,
-      "heim": true,
-      "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "TSV 1874 Kottern",
-      "teams": [
-        "u17"
-      ],
-      "id": "2026-11-13-19-00-b-junioren-spvgg-kaufbeuren-tsv-1874-kottern"
-    },
     {
       "altersklasse": "A-Junioren",
       "typ": "Punktspiel",
