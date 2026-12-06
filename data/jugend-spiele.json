@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T00:31:39.120965+00:00",
+  "updatedAt": "2026-12-06T18:12:08.863880+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
-  "zeitraumAb": "2026-12-06",
+  "zeitraumAb": "2026-12-12",
   "games": [
     {
       "altersklasse": "C-Junioren",
@@ -793,6 +793,24 @@
         "u15"
       ],
       "id": "2027-03-06-12-00-c-junioren-tsv-1909-gersthofen-u15-spvgg-kaufbeuren"
+    },
+    {
+      "altersklasse": "B-Juniorinnen",
+      "typ": "Freundschaftsspiel",
+      "wettbewerb": "Freundschaftsspiele",
+      "date": "2027-03-07",
+      "time": "15:30",
+      "home": "FFC Wacker München U17",
+      "away": "SpVgg Kaufbeuren",
+      "venue": "BSA Demleitnerstraße, Kunstrasen,Demleitnerstr. 2,81371 München",
+      "geaendert": false,
+      "heim": false,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "FFC Wacker München U17",
+      "teams": [
+        "maedels"
+      ],
+      "id": "2027-03-07-15-30-b-juniorinnen-ffc-wacker-m-nchen-u17-spvgg-kaufbeuren"
     }
   ]
 }

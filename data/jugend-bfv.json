@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:23:20.018459+00:00",
+  "updatedAt": "2026-12-06T18:12:22.639769+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -2323,23 +2323,23 @@
           {
             "pos": 5,
             "name": "FC 1920 Gundelfingen U17",
-            "sp": 12,
-            "s": 6,
+            "sp": 13,
+            "s": 7,
             "u": 0,
             "n": 6,
-            "diff": 7,
-            "pkt": 18,
+            "diff": 9,
+            "pkt": 21,
             "svk": false,
             "logo": "00ES8GNJGK00000PVV0AG08LVUPGND5I"
           },
           {
             "pos": 6,
             "name": "FV Illertissen U16",
-            "sp": 12,
+            "sp": 13,
             "s": 5,
             "u": 3,
-            "n": 4,
-            "diff": 4,
+            "n": 5,
+            "diff": 2,
             "pkt": 18,
             "svk": false,
             "logo": "01CSGBH4NC000000VV0AG80NVU9EFVSV"
