@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-05T18:23:08.939299+00:00",
+  "updatedAt": "2026-12-06T00:31:39.120965+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-06",
   "games": [
-    {
-      "altersklasse": "A-Junioren",
-      "typ": "Punktspiel",
-      "wettbewerb": "Kreisliga",
-      "date": "2026-11-14",
-      "time": "14:00",
-      "home": "SG Stauden",
-      "away": "SpVgg Kaufbeuren",
-      "venue": "Alfred-Leichtle-Stadion,Mindelheimer Str. 9,86868 Mittelneufnach",
-      "geaendert": false,
-      "heim": false,
-      "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "SG Stauden",
-      "teams": [
-        "u19"
-      ],
-      "id": "2026-11-14-14-00-a-junioren-sg-stauden-spvgg-kaufbeuren"
-    },
     {
       "altersklasse": "C-Junioren",
       "typ": "Punktspiel",
