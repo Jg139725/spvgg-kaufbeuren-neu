@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-06T18:12:08.863880+00:00",
+  "updatedAt": "2026-12-07T00:36:22.528749+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-12",
   "games": [
-    {
-      "altersklasse": "C-Junioren",
-      "typ": "Punktspiel",
-      "wettbewerb": "Bezirksoberliga",
-      "date": "2026-11-15",
-      "time": "13:00",
-      "home": "SpVgg Kaufbeuren",
-      "away": "SV Steinheim",
-      "venue": "Sportpark Haken KR,Wolftrigelstr. 11,87600 Kaufbeuren",
-      "geaendert": false,
-      "heim": true,
-      "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "SV Steinheim",
-      "teams": [
-        "u15"
-      ],
-      "id": "2026-11-15-13-00-c-junioren-spvgg-kaufbeuren-sv-steinheim"
-    },
     {
       "altersklasse": "B-Junioren",
       "typ": "Punktspiel",
