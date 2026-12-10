@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:35:26.656143+00:00",
+  "updatedAt": "2026-12-10T18:52:48.191101+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -2451,6 +2451,28 @@
         "url": "https://www.bfv.de/mannschaften/-/016QFU6GAK000000VV0AG811VTSDEJ30",
         "matches": [
           {
+            "date": "2027-02-14",
+            "time": "14:00",
+            "home": "SpVgg Kaufbeuren",
+            "away": "FC Memmingen 2",
+            "heim": true,
+            "typ": "Freundschaftsspiele",
+            "wettbewerb": "FS/CJ/B-FS/B-S/1",
+            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
+            "awayLogo": "00ES8GNJ44000004VV0AG08LVUPGND5I"
+          },
+          {
+            "date": "2027-02-28",
+            "time": "12:00",
+            "home": "SpVgg Kaufbeuren",
+            "away": "SVO Germaringen",
+            "heim": true,
+            "typ": "Freundschaftsspiele",
+            "wettbewerb": "FS/CJ/B-FS/B-S/1",
+            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
+            "awayLogo": "00ES8GNJCS00001AVV0AG08LVUPGND5I"
+          },
+          {
             "date": "2027-03-06",
             "time": "12:00",
             "home": "TSV 1909 Gersthofen U15",
@@ -2559,17 +2581,6 @@
             "wettbewerb": "U 15 (C-Jun.) Bezirksoberliga Schwaben",
             "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
             "awayLogo": "00ES8GNJAC00000NVV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2027-06-19",
-            "time": "11:30",
-            "home": "TSV Meitingen",
-            "away": "SpVgg Kaufbeuren",
-            "heim": false,
-            "typ": "Meisterschaften",
-            "wettbewerb": "U 15 (C-Jun.) Bezirksoberliga Schwaben",
-            "homeLogo": "00ES8GNJKC00000MVV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
           }
         ],
         "results": [

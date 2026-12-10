@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:35:16.010380+00:00",
+  "updatedAt": "2026-12-10T18:52:32.768504+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-12",
   "games": [
@@ -739,6 +739,42 @@
         "u17"
       ],
       "id": "2027-02-14-12-00-b-junioren-spvgg-kaufbeuren-sgm-sc-unterzeil-aichstetten-seibranz-i"
+    },
+    {
+      "altersklasse": "C-Junioren",
+      "typ": "Freundschaftsspiel",
+      "wettbewerb": "Freundschaftsspiele",
+      "date": "2027-02-14",
+      "time": "14:00",
+      "home": "SpVgg Kaufbeuren",
+      "away": "FC Memmingen 2",
+      "venue": "Sportpark Haken KR,Wolftrigelstr. 11,87600 Kaufbeuren",
+      "geaendert": false,
+      "heim": true,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "FC Memmingen 2",
+      "teams": [
+        "u15"
+      ],
+      "id": "2027-02-14-14-00-c-junioren-spvgg-kaufbeuren-fc-memmingen-2"
+    },
+    {
+      "altersklasse": "C-Junioren",
+      "typ": "Freundschaftsspiel",
+      "wettbewerb": "Freundschaftsspiele",
+      "date": "2027-02-28",
+      "time": "12:00",
+      "home": "SpVgg Kaufbeuren",
+      "away": "SVO Germaringen",
+      "venue": "Sportpark Haken KR,Wolftrigelstr. 11,87600 Kaufbeuren",
+      "geaendert": false,
+      "heim": true,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "SVO Germaringen",
+      "teams": [
+        "u15"
+      ],
+      "id": "2027-02-28-12-00-c-junioren-spvgg-kaufbeuren-svo-germaringen"
     },
     {
       "altersklasse": "B-Juniorinnen",
