@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:36:22.528749+00:00",
+  "updatedAt": "2026-12-10T03:35:16.010380+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-12",
   "games": [
@@ -721,6 +721,24 @@
         "u17"
       ],
       "id": "2027-02-13-11-00-b-junioren-fc-kempten-spvgg-kaufbeuren"
+    },
+    {
+      "altersklasse": "B-Junioren",
+      "typ": "Freundschaftsspiel",
+      "wettbewerb": "Freundschaftsspiele",
+      "date": "2027-02-14",
+      "time": "12:00",
+      "home": "SpVgg Kaufbeuren",
+      "away": "SGM SC Unterzeil/Aichstetten/Seibranz I",
+      "venue": "Sportpark Haken KR,Wolftrigelstr. 11,87600 Kaufbeuren",
+      "geaendert": false,
+      "heim": true,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "SGM SC Unterzeil/Aichstetten/Seibranz I",
+      "teams": [
+        "u17"
+      ],
+      "id": "2027-02-14-12-00-b-junioren-spvgg-kaufbeuren-sgm-sc-unterzeil-aichstetten-seibranz-i"
     },
     {
       "altersklasse": "B-Juniorinnen",

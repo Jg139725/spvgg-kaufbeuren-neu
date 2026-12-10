@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:12:22.639769+00:00",
+  "updatedAt": "2026-12-10T03:35:26.656143+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -1972,6 +1972,17 @@
             "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
           },
           {
+            "date": "2027-02-14",
+            "time": "12:00",
+            "home": "SpVgg Kaufbeuren",
+            "away": "SGM SC Unterzeil/Aichstetten/Seibranz I",
+            "heim": true,
+            "typ": "Freundschaftsspiele",
+            "wettbewerb": "FS/BJ/B-FS/B-S/1",
+            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
+            "awayLogo": ""
+          },
+          {
             "date": "2027-03-05",
             "time": "19:00",
             "home": "SpVgg Kaufbeuren",
@@ -2058,17 +2069,6 @@
             "wettbewerb": "U 17 (B-Jun.) Bezirksoberliga Schwaben",
             "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
             "awayLogo": "00ES8GNJ44000004VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2027-04-23",
-            "time": "17:30",
-            "home": "SG Dirlewang/Auerbach-Stetten",
-            "away": "SpVgg Kaufbeuren",
-            "heim": false,
-            "typ": "Meisterschaften",
-            "wettbewerb": "U 17 (B-Jun.) Bezirksoberliga Schwaben",
-            "homeLogo": "00ES8GNJ2S00000MVV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
           }
         ],
         "results": [
