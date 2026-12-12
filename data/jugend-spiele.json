@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-10T18:52:32.768504+00:00",
+  "updatedAt": "2026-12-12T06:07:04.352865+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-12",
   "games": [
-    {
-      "altersklasse": "B-Junioren",
-      "typ": "Punktspiel",
-      "wettbewerb": "Bezirksoberliga",
-      "date": "2026-11-20",
-      "time": "18:00",
-      "home": "(SG) Donau/Lech",
-      "away": "SpVgg Kaufbeuren",
-      "venue": "Sportplatz Feldheim,Raiffeisenstr.,86694 Niederschönenfeld",
-      "geaendert": false,
-      "heim": false,
-      "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "(SG) Donau/Lech",
-      "teams": [
-        "u17"
-      ],
-      "id": "2026-11-20-18-00-b-junioren-sg-donau-lech-spvgg-kaufbeuren"
-    },
     {
       "altersklasse": "C-Junioren",
       "typ": "Punktspiel",
