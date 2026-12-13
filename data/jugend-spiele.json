@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-12T06:07:04.352865+00:00",
+  "updatedAt": "2026-12-13T13:50:15.374267+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
-  "zeitraumAb": "2026-12-12",
+  "zeitraumAb": "2026-12-13",
   "games": [
-    {
-      "altersklasse": "C-Junioren",
-      "typ": "Punktspiel",
-      "wettbewerb": "Bezirksoberliga",
-      "date": "2026-11-21",
-      "time": "11:30",
-      "home": "TSV Schwabmünchen U15",
-      "away": "SpVgg Kaufbeuren",
-      "venue": "siegmund arena Platz 3,Riedstr. 59,86830 Schwabmünchen",
-      "geaendert": false,
-      "heim": false,
-      "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "TSV Schwabmünchen U15",
-      "teams": [
-        "u15"
-      ],
-      "id": "2026-11-21-11-30-c-junioren-tsv-schwabm-nchen-u15-spvgg-kaufbeuren"
-    },
     {
       "altersklasse": "A-Junioren",
       "typ": "Punktspiel",
@@ -526,24 +508,6 @@
       "typ": "Hallenturnier",
       "wettbewerb": "Hallen-Kreisturnier",
       "date": "2026-12-13",
-      "time": "14:00",
-      "home": "TSV Pfronten",
-      "away": "SpVgg Kaufbeuren",
-      "venue": "Turnhalle Staatliches Gymnasium,Dr.-Enzinger-Str. 5,87629 Füssen",
-      "geaendert": false,
-      "heim": false,
-      "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "TSV Pfronten",
-      "teams": [
-        "u17"
-      ],
-      "id": "2026-12-13-14-00-b-junioren-tsv-pfronten-spvgg-kaufbeuren"
-    },
-    {
-      "altersklasse": "B-Junioren",
-      "typ": "Hallenturnier",
-      "wettbewerb": "Hallen-Kreisturnier",
-      "date": "2026-12-13",
       "time": "15:00",
       "home": "SpVgg Kaufbeuren",
       "away": "FC Füssen",
@@ -829,6 +793,60 @@
         "maedels"
       ],
       "id": "2027-03-07-15-30-b-juniorinnen-ffc-wacker-m-nchen-u17-spvgg-kaufbeuren"
+    },
+    {
+      "altersklasse": "A-Junioren",
+      "typ": "Freundschaftsspiel",
+      "wettbewerb": "Freundschaftsspiele",
+      "date": "2027-03-14",
+      "time": "11:00",
+      "home": "SpVgg Kaufbeuren",
+      "away": "FC Thalhofen",
+      "venue": "Sportpark Haken KR,Wolftrigelstr. 11,87600 Kaufbeuren",
+      "geaendert": false,
+      "heim": true,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "FC Thalhofen",
+      "teams": [
+        "u19"
+      ],
+      "id": "2027-03-14-11-00-a-junioren-spvgg-kaufbeuren-fc-thalhofen"
+    },
+    {
+      "altersklasse": "B-Junioren",
+      "typ": "Punktspiel",
+      "wettbewerb": "Bezirksoberliga",
+      "date": "2027-03-14",
+      "time": "11:00",
+      "home": "(SG) Joshofen Bergheim Ried",
+      "away": "SpVgg Kaufbeuren",
+      "venue": "Kunstrasenplatz SpVgg Joshofen Bergheim,Nußschütt 4,86633 Neuburg a.d.Donau",
+      "geaendert": false,
+      "heim": false,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "(SG) Joshofen Bergheim Ried",
+      "teams": [
+        "u17"
+      ],
+      "id": "2027-03-14-11-00-b-junioren-sg-joshofen-bergheim-ried-spvgg-kaufbeuren"
+    },
+    {
+      "altersklasse": "C-Junioren",
+      "typ": "Punktspiel",
+      "wettbewerb": "Bezirksoberliga",
+      "date": "2027-03-14",
+      "time": "13:00",
+      "home": "SpVgg Kaufbeuren",
+      "away": "FC Kempten",
+      "venue": "Sportpark Haken Platz 2,Wolftrigelstr. 11,87600 Kaufbeuren",
+      "geaendert": false,
+      "heim": true,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "FC Kempten",
+      "teams": [
+        "u15"
+      ],
+      "id": "2027-03-14-13-00-c-junioren-spvgg-kaufbeuren-fc-kempten"
     }
   ]
 }
