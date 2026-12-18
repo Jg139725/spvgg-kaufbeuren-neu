@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:54:41.988750+00:00",
+  "updatedAt": "2026-12-18T20:00:27.720551+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-19",
   "games": [
@@ -811,6 +811,24 @@
         "u15"
       ],
       "id": "2027-03-14-13-00-c-junioren-spvgg-kaufbeuren-fc-kempten"
+    },
+    {
+      "altersklasse": "B-Junioren",
+      "typ": "Punktspiel",
+      "wettbewerb": "Bezirksoberliga",
+      "date": "2027-03-19",
+      "time": "19:00",
+      "home": "SpVgg Kaufbeuren",
+      "away": "TSV Bobingen U17",
+      "venue": "Parkstadion Kaufbeuren,Berliner Platz 6,87600 Kaufbeuren",
+      "geaendert": false,
+      "heim": true,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "TSV Bobingen U17",
+      "teams": [
+        "u17"
+      ],
+      "id": "2027-03-19-19-00-b-junioren-spvgg-kaufbeuren-tsv-bobingen-u17"
     }
   ]
 }
