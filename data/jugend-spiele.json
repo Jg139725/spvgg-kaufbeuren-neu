@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:00:27.720551+00:00",
+  "updatedAt": "2026-12-19T15:09:29.267227+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2026-12-19",
   "games": [
@@ -526,57 +526,19 @@
       "typ": "Hallenturnier",
       "wettbewerb": "Hallen-Kreisturnier",
       "date": "2026-12-19",
-      "time": "14:30",
-      "home": "SpVgg Kaufbeuren",
-      "away": "SV Stöttwang",
-      "venue": "",
-      "geaendert": false,
-      "heim": true,
-      "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "SV Stöttwang",
-      "teams": [
-        "u13",
-        "u12"
-      ],
-      "id": "2026-12-19-14-30-d-junioren-spvgg-kaufbeuren-sv-st-ttwang"
-    },
-    {
-      "altersklasse": "D-Junioren",
-      "typ": "Hallenturnier",
-      "wettbewerb": "Hallen-Kreisturnier",
-      "date": "2026-12-19",
-      "time": "14:50",
-      "home": "(SG) Waltenhofen-Hegge / Sulzberg /",
+      "time": "16:20",
+      "home": "SG Tannenbichl",
       "away": "SpVgg Kaufbeuren",
       "venue": "",
       "geaendert": false,
       "heim": false,
       "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "(SG) Waltenhofen-Hegge / Sulzberg /",
+      "gegner": "SG Tannenbichl",
       "teams": [
         "u13",
         "u12"
       ],
-      "id": "2026-12-19-14-50-d-junioren-sg-waltenhofen-hegge-sulzberg-spvgg-kaufbeuren"
-    },
-    {
-      "altersklasse": "D-Junioren",
-      "typ": "Hallenturnier",
-      "wettbewerb": "Hallen-Kreisturnier",
-      "date": "2026-12-19",
-      "time": "15:30",
-      "home": "SV Oberostendorf",
-      "away": "SpVgg Kaufbeuren",
-      "venue": "",
-      "geaendert": false,
-      "heim": false,
-      "svk_team": "SpVgg Kaufbeuren",
-      "gegner": "SV Oberostendorf",
-      "teams": [
-        "u13",
-        "u12"
-      ],
-      "id": "2026-12-19-15-30-d-junioren-sv-oberostendorf-spvgg-kaufbeuren"
+      "id": "2026-12-19-16-20-d-junioren-sg-tannenbichl-spvgg-kaufbeuren"
     },
     {
       "altersklasse": "B-Junioren",
@@ -829,6 +791,42 @@
         "u17"
       ],
       "id": "2027-03-19-19-00-b-junioren-spvgg-kaufbeuren-tsv-bobingen-u17"
+    },
+    {
+      "altersklasse": "C-Junioren",
+      "typ": "Punktspiel",
+      "wettbewerb": "Bezirksoberliga",
+      "date": "2027-03-20",
+      "time": "11:00",
+      "home": "FC Stätzling U14",
+      "away": "SpVgg Kaufbeuren",
+      "venue": "Sportanlagen des FC Stätzling Feld 2,St.-Anton-Str. 46,86316 Friedberg",
+      "geaendert": false,
+      "heim": false,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "FC Stätzling U14",
+      "teams": [
+        "u15"
+      ],
+      "id": "2027-03-20-11-00-c-junioren-fc-st-tzling-u14-spvgg-kaufbeuren"
+    },
+    {
+      "altersklasse": "A-Junioren",
+      "typ": "Punktspiel",
+      "wettbewerb": "Kreisliga",
+      "date": "2027-03-20",
+      "time": "13:00",
+      "home": "SVO Germaringen",
+      "away": "SpVgg Kaufbeuren",
+      "venue": "Stadion Germaringen,Sportpark 3,87656 Germaringen",
+      "geaendert": false,
+      "heim": false,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "SVO Germaringen",
+      "teams": [
+        "u19"
+      ],
+      "id": "2027-03-20-13-00-a-junioren-svo-germaringen-spvgg-kaufbeuren"
     }
   ]
 }
