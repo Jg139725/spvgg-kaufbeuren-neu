@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:52:48.191101+00:00",
+  "updatedAt": "2026-12-19T19:16:21.002730+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -2877,7 +2877,19 @@
         "bfvName": "SpVgg Kaufbeuren",
         "wettbewerb": "U 13 (D-Jun.) KL Allgäu Nord / Herbst",
         "url": "https://www.bfv.de/mannschaften/-/016QFRT9HG000000VV0AG80NVVPVDHC8",
-        "matches": [],
+        "matches": [
+          {
+            "date": "2027-03-12",
+            "time": "18:00",
+            "home": "(SG) Waltenhofen-Hegge/Sulzberg/Niedersonthofen/Martinszell",
+            "away": "SpVgg Kaufbeuren",
+            "heim": false,
+            "typ": "Freundschaftsspiele",
+            "wettbewerb": "FS/DJ/K-FS/ALGÄU/1",
+            "homeLogo": "01L03LO2A4000000VV0AG811VV4SAHHI",
+            "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
+          }
+        ],
         "results": [
           {
             "date": "2026-10-31",

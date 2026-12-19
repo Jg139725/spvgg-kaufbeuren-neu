@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T15:09:29.267227+00:00",
+  "updatedAt": "2026-12-19T19:16:11.229680+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
-  "zeitraumAb": "2026-12-19",
+  "zeitraumAb": "2027-02-05",
   "games": [
     {
       "altersklasse": "E-Junioren",
@@ -719,6 +719,25 @@
         "maedels"
       ],
       "id": "2027-03-07-15-30-b-juniorinnen-ffc-wacker-m-nchen-u17-spvgg-kaufbeuren"
+    },
+    {
+      "altersklasse": "D-Junioren",
+      "typ": "Freundschaftsspiel",
+      "wettbewerb": "Freundschaftsspiele",
+      "date": "2027-03-12",
+      "time": "18:00",
+      "home": "(SG) Waltenhofen-Hegge/Sulzberg/",
+      "away": "SpVgg Kaufbeuren",
+      "venue": "",
+      "geaendert": false,
+      "heim": false,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "(SG) Waltenhofen-Hegge/Sulzberg/",
+      "teams": [
+        "u13",
+        "u12"
+      ],
+      "id": "2027-03-12-18-00-d-junioren-sg-waltenhofen-hegge-sulzberg-spvgg-kaufbeuren"
     },
     {
       "altersklasse": "A-Junioren",
