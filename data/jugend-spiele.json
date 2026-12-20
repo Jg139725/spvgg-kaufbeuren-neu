@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:16:11.229680+00:00",
+  "updatedAt": "2026-12-20T19:34:00.649132+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2027-02-05",
   "games": [
@@ -846,6 +846,24 @@
         "u19"
       ],
       "id": "2027-03-20-13-00-a-junioren-svo-germaringen-spvgg-kaufbeuren"
+    },
+    {
+      "altersklasse": "B-Junioren",
+      "typ": "Freundschaftsspiel",
+      "wettbewerb": "Freundschaftsspiele",
+      "date": "2027-03-21",
+      "time": "16:30",
+      "home": "FC Kempten",
+      "away": "SpVgg Kaufbeuren",
+      "venue": "Illerstadion Kempten / Kunstrasen,Jahnweg 9,87437 Kempten (Allgäu)",
+      "geaendert": false,
+      "heim": false,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "FC Kempten",
+      "teams": [
+        "u17"
+      ],
+      "id": "2027-03-21-16-30-b-junioren-fc-kempten-spvgg-kaufbeuren"
     }
   ]
 }
