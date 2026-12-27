@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:16:21.002730+00:00",
+  "updatedAt": "2026-12-27T13:55:45.258856+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -33,7 +33,7 @@
           },
           {
             "date": "2027-03-06",
-            "time": "14:00",
+            "time": "13:00",
             "home": "SpVgg Kaufbeuren",
             "away": "SVO Germaringen",
             "heim": true,
@@ -666,7 +666,7 @@
           },
           {
             "date": "2027-03-06",
-            "time": "16:30",
+            "time": "15:30",
             "home": "SpVgg Kaufbeuren 2",
             "away": "FSV Inningen",
             "heim": true,
