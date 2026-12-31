@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:55:45.258856+00:00",
+  "updatedAt": "2026-12-31T17:29:31.371947+00:00",
   "source": "https://www.bfv.de",
   "teams": {
     "herren": [
@@ -2462,6 +2462,17 @@
             "awayLogo": "00ES8GNJ44000004VV0AG08LVUPGND5I"
           },
           {
+            "date": "2027-02-27",
+            "time": "12:00",
+            "home": "SpVgg Kaufbeuren",
+            "away": "SGM Sontheim/Hermaringen I",
+            "heim": true,
+            "typ": "Freundschaftsspiele",
+            "wettbewerb": "FS/CJ/B-FS/B-S/1",
+            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
+            "awayLogo": ""
+          },
+          {
             "date": "2027-02-28",
             "time": "12:00",
             "home": "SpVgg Kaufbeuren",
@@ -2570,17 +2581,6 @@
             "wettbewerb": "U 15 (C-Jun.) Bezirksoberliga Schwaben",
             "homeLogo": "00ES8GNJ7S000004VV0AG08LVUPGND5I",
             "awayLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I"
-          },
-          {
-            "date": "2027-06-13",
-            "time": "13:00",
-            "home": "SpVgg Kaufbeuren",
-            "away": "TSV Schwabmünchen U15",
-            "heim": true,
-            "typ": "Meisterschaften",
-            "wettbewerb": "U 15 (C-Jun.) Bezirksoberliga Schwaben",
-            "homeLogo": "00ES8GNJE4000007VV0AG08LVUPGND5I",
-            "awayLogo": "00ES8GNJAC00000NVV0AG08LVUPGND5I"
           }
         ],
         "results": [

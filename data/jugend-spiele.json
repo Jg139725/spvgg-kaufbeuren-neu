@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:39:33.481657+00:00",
+  "updatedAt": "2026-12-31T17:29:14.906918+00:00",
   "source": "https://service.bfv.de/rest/pdfexport/vereinsspiele?id=00ES8GNJE4000007VV0AG08LVUPGND5I",
   "zeitraumAb": "2027-02-05",
   "games": [
@@ -273,6 +273,24 @@
         "u15"
       ],
       "id": "2027-02-14-14-00-c-junioren-spvgg-kaufbeuren-fc-memmingen-2"
+    },
+    {
+      "altersklasse": "C-Junioren",
+      "typ": "Freundschaftsspiel",
+      "wettbewerb": "Freundschaftsspiele",
+      "date": "2027-02-27",
+      "time": "12:00",
+      "home": "SpVgg Kaufbeuren",
+      "away": "SGM Sontheim/Hermaringen I",
+      "venue": "Parkstadion Kaufbeuren,Berliner Platz 6,87600 Kaufbeuren",
+      "geaendert": false,
+      "heim": true,
+      "svk_team": "SpVgg Kaufbeuren",
+      "gegner": "SGM Sontheim/Hermaringen I",
+      "teams": [
+        "u15"
+      ],
+      "id": "2027-02-27-12-00-c-junioren-spvgg-kaufbeuren-sgm-sontheim-hermaringen-i"
     },
     {
       "altersklasse": "C-Junioren",
